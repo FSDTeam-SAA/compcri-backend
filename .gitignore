@@ -5,4 +5,7 @@ coverage/
 
 # Reusable generated voice samples (not source files)
 data/voice-previews/
+
+# env files (secrets) - restored after malware removed the rule
+!.env.example
 config.bat
